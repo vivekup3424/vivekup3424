@@ -25,14 +25,6 @@
 </a>
 <a href="https://github.com/vivekup3424?tab=followers"><img src="https://img.shields.io/github/followers/vivekup3424?label=Followers&style=social" alt="GitHub Badge"></a>
 </p>
-<h2>📊 My Github Stats</h2>
-
-<p align="center">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Vivek Upadhyay's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=vivekup3424&theme=highcontrast&hide_border=true&background=0D1117"/>
-        <img alt="Vivek Upadhyay's streak" src="https://github-readme-stats.vercel.app/api?username=vivekup3424&show_icons=true&theme=radical"/>
-        <img alt="Leetcode's streak" src="https://leetcard.jacoblin.cool/vivekup3424">
-        <img alt="github trophies" src = "https://github-profile-trophy.vercel.app/?username=vivekup3424&theme=onedark">
-</p>
 <h2> 📬 Reach me out</h2>
 <p align="left">
 <a href = "https://www.linkedin.com/in/vivekup3424/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
